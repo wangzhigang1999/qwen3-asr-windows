@@ -1,0 +1,22 @@
+# Virtualenv (recreated from uv.lock)
+.venv/
+
+# Model weights (downloaded separately via ModelScope / HF)
+Qwen3-ASR-0.6B/
+Qwen3-ASR-1.7B/
+Qwen3-ForcedAligner-0.6B/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.python-version
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+Thumbs.db
+.DS_Store

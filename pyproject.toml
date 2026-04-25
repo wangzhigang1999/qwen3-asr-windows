@@ -1,0 +1,25 @@
+[project]
+name = "qwen3-asr-local"
+version = "0.1.0"
+description = "Local Qwen3-ASR-0.6B inference on Windows"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "qwen-asr",
+    "modelscope",
+    "torch",
+    "torchaudio",
+    "av>=17.0.1",
+]
+
+[[tool.uv.index]]
+url = "https://pypi.tuna.tsinghua.edu.cn/simple"
+default = true
+
+[[tool.uv.index]]
+name = "pytorch-cu124"
+url = "https://download.pytorch.org/whl/cu124"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu124" }
+torchaudio = { index = "pytorch-cu124" }
